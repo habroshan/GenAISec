@@ -73,7 +73,7 @@ The leakage-safe structured features are turn index, newly introduced entity cou
 For the additional robustness, enterprise-security baseline and intervention analysis:
 
 ```bash
-python run_remaining_validation.py \
+python remaining_validation.py \
   --balanced data/profiles/balanced/prompt_sessions_labeled.json \
   --realistic data/profiles/realistic_mixture/prompt_sessions_labeled.json \
   --risk data/profiles/risk_enriched/prompt_sessions_labeled.json \
